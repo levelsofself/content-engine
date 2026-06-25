@@ -1,0 +1,7 @@
+.env
+staged-post.json
+clip.mp4
+clip_music.mp4
+__pycache__/
+*.pyc
+music/
