@@ -1,0 +1,75 @@
+{
+  "source": {
+    "video_url": "https://drive.example.com/raw/one-honest-take.mp4",
+    "duration_sec": 384,
+    "recorded_lane": "video"
+  },
+  "status": "STAGE",
+  "note": "Example output only. Nothing here is hosted or posted. Run with --live to publish after review.",
+  "clips": [
+    {
+      "id": "clip_001",
+      "title": "Separate fear from possibility",
+      "start_sec": 42,
+      "end_sec": 71,
+      "orientation": "vertical",
+      "subtitles": true,
+      "virality_score": 87,
+      "music": { "track": "calm-01.mp3", "mood": "reflective", "duck_db": -14 },
+      "captions": {
+        "tiktok": "The one question that separates fear from possibility.",
+        "instagram": "Stuck between fear and possibility? Start here.",
+        "youtube": "Separate your fears from your possibilities",
+        "facebook": "A short thought on fear and possibility.",
+        "linkedin": "How I separate fear from possibility before I decide anything."
+      }
+    },
+    {
+      "id": "clip_002",
+      "title": "Realness over slop",
+      "start_sec": 150,
+      "end_sec": 176,
+      "orientation": "vertical",
+      "subtitles": true,
+      "virality_score": 74,
+      "music": { "track": "warm-02.mp3", "mood": "grounded", "duck_db": -14 },
+      "captions": {
+        "tiktok": "Realness, not AI slop.",
+        "instagram": "Use AI to scale who you already are.",
+        "youtube": "Realness, not AI slop",
+        "facebook": "Why most AI content feels fake, and how to fix it.",
+        "linkedin": "Realness over slop: scale who you already are, not someone new."
+      }
+    },
+    {
+      "id": "clip_003",
+      "title": "One video, a week of content",
+      "start_sec": 305,
+      "end_sec": 333,
+      "orientation": "vertical",
+      "subtitles": true,
+      "virality_score": 61,
+      "music": { "track": "bright-03.mp3", "mood": "hopeful", "duck_db": -12 },
+      "captions": {
+        "tiktok": "One honest video became a whole week of content.",
+        "instagram": "One take. A week of real content.",
+        "youtube": "Turn one video into a week of content",
+        "facebook": "How one recording becomes a week of posts.",
+        "linkedin": "One recording, a week of content and one usable asset."
+      }
+    }
+  ],
+  "text_pack": {
+    "blog_post": "outline_ready",
+    "threads": 2,
+    "quote_cards": 3,
+    "email": "draft_ready",
+    "ebook_outline": "draft_ready"
+  },
+  "audience_adaptations": ["child", "teen", "parent", "leader"],
+  "music_attribution": "Royalty-free. Credit ships in each post description.",
+  "review": {
+    "requires_human_approval": true,
+    "approved": false
+  }
+}
